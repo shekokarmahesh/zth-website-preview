@@ -2,7 +2,7 @@
 
 import React, { createContext, useContext, useCallback } from "react";
 
-type Theme = "light";
+type Theme = "light" | "dark";
 
 interface ThemeContextValue {
   theme: Theme;

@@ -39,10 +39,10 @@ export default function ThreeBackground() {
     // --- Main torus knot (wireframe) ---
     const torusKnotGeo = new THREE.TorusKnotGeometry(1.2, 0.35, 180, 24, 2, 3);
     const torusKnotMat = new THREE.MeshBasicMaterial({
-      color: theme === "dark" ? goldColor : lightGoldColor,
+      color: theme === 'dark' ? goldColor : lightGoldColor,
       wireframe: true,
       transparent: true,
-      opacity: theme === "dark" ? 0.07 : 0.1,
+      opacity: theme === 'dark' ? 0.07 : 0.1,
     });
     const torusKnot = new THREE.Mesh(torusKnotGeo, torusKnotMat);
     torusKnot.position.set(3, 0, -1);
